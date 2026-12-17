@@ -1,0 +1,5 @@
+campaign,keyword,match_type,clicks,impressions,ctr,avg_cpc_eur,cost_eur,conversions,cost_per_conv_eur,conv_value,conv_rate,notes
+MP_Generator,meal planner,phrase,229,3171,7.22%,0.58,133.79,79,1.69,75.43,34.50%,conversions include sign-ups
+MP_Generator,weekly meal planner,,12,122,9.84%,0.95,11.43,1,11.43,0.50,8.33%,conversions include sign-ups
+Leads-Generator,meal plan generator,,207,2950,7.02%,0.75,154.30,69,2.24,90.51,33.33%,conversions include sign-ups; conv_value = original conv value
+Leads-Generator,weekly meal plan generator,,124,1627,7.62%,0.68,84.33,34,2.48,51.81,27.42%,conversions include sign-ups; conv_value = original conv value
